@@ -1,0 +1,27 @@
+package FORMASGEOMETRICAAS;
+
+public class Circula {
+
+double raio;
+double area;
+double perímetro;
+double constante;
+
+//métodos
+//método construtor
+
+public circulo(double raio) {
+this.raio = raio;
+}
+public void calcularArea() {
+this.area = this.perímetro * this.raio;
+}
+public void calcularArea() {
+this.perímetro = this.raio * 2;
+}
+public void imprimir() {
+System.out.println("perímetro: " + this.constante);
+System.out.println("constante: " + this.constante);
+System.out.println("raio: " + this.raio);
+}
+}
